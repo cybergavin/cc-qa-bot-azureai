@@ -26,8 +26,8 @@ https://github.com/user-attachments/assets/822ffc48-0d65-4c26-9d66-f995b7f7947d
 ### Setup
 1. Clone the repository:
    ```sh
-   git clone <repository-url>
-   cd <repository>
+   git clone https://github.com/cybergavin/cc-qa-bot-azureai.git
+   cd cc-qa-bot-azureai
    ```
 2. Create a virtual environment and install dependencies:
    ```sh
